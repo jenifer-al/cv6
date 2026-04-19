@@ -1,0 +1,303 @@
+
+html{
+    font-family: Verdana, Arial, sans-serif, system-ui;
+    font-size: 12px; /* (comentario css) Letra base: rem */
+} 
+
+
+
+
+body{
+
+    width: 80%;
+    margin:0 auto;
+    background-color:#E0FFFF;
+
+
+}
+
+header{
+
+    background-color:#008B8B;
+    padding:1%;
+    text-align: center;
+    margin-top: 1%;
+   
+  
+}
+
+
+header nav a{
+
+    color:#FFFFFF;
+    text-decoration: none;
+    margin-left: 1%;
+    margin-right:1% ;
+
+
+}
+
+
+header nav a:hover{
+
+    color:#FFD700;
+    font-weight:bold;
+     text-shadow:1px 3px 15px #FFD700;
+     
+
+
+}
+
+
+.amarilla{
+
+    color: #FFD700;
+
+
+}
+
+
+figure img{
+
+    width:100%;
+
+
+}
+
+
+main figure{
+
+    width:20%;
+    margin-top:5;
+   
+
+
+
+}
+
+main img{
+
+    border-radius:50px; 
+
+}
+
+
+main a{
+
+    text-decoration: none;
+
+}
+
+
+main figure figcaption{
+
+    font-weight: bold;
+    font-size: 1.5em;
+    margin-left:2%;
+
+
+}
+
+
+main h1{
+    color:#008B8B ;
+
+
+
+}
+
+main h2{
+
+    color:#008B8B ;
+    font-size: 1.5vw;
+
+
+}
+
+
+main ul a{
+
+    color:#008B8B;
+    font-size:1.5em;
+
+
+
+}
+
+
+main ul a:hover{
+
+    color:#FFA500;
+
+
+}
+
+    
+.color{
+
+    color:#FFFFFF;
+
+
+}
+
+
+
+
+main p{
+
+    font-size: 1em;
+    font-weight:bold;
+ 
+
+}
+
+main details{
+   
+    background-color:#E0FFFF;
+    color:#000000;
+
+
+}
+
+
+main details p{
+
+    font-size:1em;
+   
+ 
+
+}
+
+main details summary{
+    font-size:1.9em;
+    background-color:#20B2AA;
+    color:#FFFFFF;
+    margin-top:2%;
+    
+ 
+
+}
+
+
+
+
+.tipografia{
+    font-size:1.5em;
+    font-weight:normal;
+
+
+
+}
+
+table{
+    width:100%;
+    border: 2px;
+    border-style: solid;
+    border-color:#008B8B;
+    margin-top:1%;
+
+
+}
+
+table caption{
+    font-size:1.5em;
+    margin-top:0;
+    margin-bottom:3%;
+    color:#008B8B ;
+    font-weight:bold;
+
+
+}
+
+
+td,th{
+
+    border: 1px;
+    border-style: dotted;
+    border-color:#008B8B;
+    padding:3%;
+   
+
+}
+
+
+table th{
+
+    font-weight:bold;
+    font-size: 1.5em;
+
+}
+
+
+table td{
+
+   font-size: 1.5em; 
+
+
+}
+
+   #catphoto{
+    width:10%;
+    border: 2px;
+    border-color:#008B8B;
+    background-color:#008B8B;
+    border-style:solid;
+    border-radius: 30px;
+    color: #FFFFFF;
+
+
+}
+
+   #catphoto::file-selector-button {
+    border: none;
+    background:#008B8B; /* Azul profesional */
+    padding: 8px 15px;
+    border-radius: 5px;
+    color: rgb(17, 16, 16);
+    cursor: pointer;
+     font-weight: bold;
+    margin-right: 10px;
+} 
+ #catphoto::file-selector-button:hover{
+
+    background-color:#00FFFF;
+    box-shadow: 2px 3px 15px #00FFFF ;
+
+
+
+
+
+ }
+
+
+
+button{
+
+    border: 2px;
+    border-color:#008B8B;
+    background-color:#008B8B;
+    border-style:solid;
+    border-radius: 30px;
+  
+}
+
+button:hover{
+    background-color:#00FFFF;
+    box-shadow: 2px 3px 15px #00FFFF ;
+
+
+}
+
+footer{
+    background-color:#008B8B;
+     color:#FFFFFF ;
+
+}
+
+
+footer a{
+
+    color:#FFFFFF ;
+
+
+}
